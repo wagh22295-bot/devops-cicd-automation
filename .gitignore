@@ -1,0 +1,10 @@
+*.log
+*.tmp
+*.swp
+*~
+.env
+*.pem
+*.key
+credentials.txt
+.DS_Store
+Thumbs.db
